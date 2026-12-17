@@ -195,6 +195,8 @@ def solve(m):
     sr, sc = divmod(s, w)
     er, ec = divmod(e, w)
     manhattan = abs(sr - er) + abs(sc - ec)
+    if manhattan == 1:
+        return 1
     walls = m.count(35)
     if walls == 0:
         return manhattan
